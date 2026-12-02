@@ -1353,6 +1353,7 @@ Happy Coding! 🚀
 | [1302-deepest-leaves-sum](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1302-deepest-leaves-sum/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
+| [1609-even-odd-tree](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1609-even-odd-tree/) | Medium |
 | [2236-root-equals-sum-of-children](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/2236-root-equals-sum-of-children) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Binary Tree
@@ -1397,6 +1398,7 @@ Happy Coding! 🚀
 | [1302-deepest-leaves-sum](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1302-deepest-leaves-sum/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
+| [1609-even-odd-tree](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1609-even-odd-tree/) | Medium |
 | [2236-root-equals-sum-of-children](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/2236-root-equals-sum-of-children) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Breadth-First Search
@@ -1422,6 +1424,7 @@ Happy Coding! 🚀
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1302-deepest-leaves-sum/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
+| [1609-even-odd-tree](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1609-even-odd-tree/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
