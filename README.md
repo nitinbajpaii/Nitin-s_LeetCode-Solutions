@@ -781,6 +781,7 @@ Happy Coding! 🚀
 | [3894-traffic-signal-color](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3921-score-validator/) | Easy |
 | [3941-password-strength](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3941-password-strength/) | Medium |
+| [4006-count-valid-prefixes](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/4006-count-valid-prefixes/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1008,6 +1009,7 @@ Happy Coding! 🚀
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3746-minimum-string-length-after-balanced-removals/) | Medium |
 | [3843-first-element-with-unique-frequency](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3843-first-element-with-unique-frequency/) | Medium |
 | [3866-first-unique-even-element](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/3866-first-unique-even-element) |
+| [4006-count-valid-prefixes](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/4006-count-valid-prefixes/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
