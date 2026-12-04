@@ -488,6 +488,7 @@ Happy Coding! 🚀
 | [3895-count-digit-appearances](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3895-count-digit-appearances/) | Medium |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3918-sum-of-primes-between-number-and-its-reverse/) | Medium |
 | [3945-digit-frequency-score](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3945-digit-frequency-score/) | Easy |
+| [3959-check-good-integer](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3959-check-good-integer/) | Easy |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/4000-largest-integer-with-given-digit-sum/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -967,6 +968,7 @@ Happy Coding! 🚀
 | [3894-traffic-signal-color](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3921-score-validator/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/3925-concatenate-array-with-reverse) |
+| [3959-check-good-integer](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3959-check-good-integer/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
