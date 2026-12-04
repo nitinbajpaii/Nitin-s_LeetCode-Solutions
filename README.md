@@ -549,6 +549,7 @@ Happy Coding! 🚀
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/master/3775-reverse-words-with-same-vowel-count) |
+| [3884-first-matching-character-from-both-ends](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3940-limit-occurrences-in-sorted-array/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
@@ -779,6 +780,7 @@ Happy Coding! 🚀
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/master/3775-reverse-words-with-same-vowel-count) |
+| [3884-first-matching-character-from-both-ends](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3894-traffic-signal-color](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3921-score-validator/) | Easy |
 | [3941-password-strength](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3941-password-strength/) | Medium |
