@@ -777,6 +777,7 @@ Happy Coding! 🚀
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3746-minimum-string-length-after-balanced-removals/) | Medium |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
@@ -889,6 +890,7 @@ Happy Coding! 🚀
 | [2390-removing-stars-from-a-string](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2487-remove-nodes-from-linked-list](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/2816-double-a-number-represented-as-a-linked-list/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3746-minimum-string-length-after-balanced-removals/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
@@ -962,6 +964,7 @@ Happy Coding! 🚀
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/master/3775-reverse-words-with-same-vowel-count) |
 | [3819-rotate-non-negative-elements](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3819-rotate-non-negative-elements/) | Medium |
