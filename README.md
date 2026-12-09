@@ -88,6 +88,7 @@ Happy Coding! 🚀
 | [0268-missing-number](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0287-find-the-duplicate-number) |
+| [0300-longest-increasing-subsequence](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0303-range-sum-query-immutable) |
 | [0312-burst-balloons](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0312-burst-balloons/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -631,6 +632,7 @@ Happy Coding! 🚀
 | [0268-missing-number](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0287-find-the-duplicate-number) |
+| [0300-longest-increasing-subsequence](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0367-valid-perfect-square) |
@@ -1077,6 +1079,7 @@ Happy Coding! 🚀
 | [0198-house-robber](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0213-house-robber-ii/) | Medium |
 | [0241-different-ways-to-add-parentheses](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
+| [0300-longest-increasing-subsequence](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0312-burst-balloons](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0312-burst-balloons/) | Hard |
 | [0338-counting-bits](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0392-is-subsequence) |
@@ -1489,6 +1492,7 @@ Happy Coding! 🚀
 ## Longest Increasing Subsequence
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0646-maximum-length-of-pair-chain](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 ## Knapsack Problem
 | Problem Name | Difficulty |
