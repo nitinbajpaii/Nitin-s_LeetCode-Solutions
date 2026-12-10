@@ -140,6 +140,7 @@ Happy Coding! 🚀
 | [0945-minimum-increment-to-make-array-unique](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0945-minimum-increment-to-make-array-unique/) | Medium |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0976-largest-perimeter-triangle](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/master/0976-largest-perimeter-triangle) |
+| [0994-rotting-oranges](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0994-rotting-oranges/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1019-next-greater-node-in-linked-list](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/1019-next-greater-node-in-linked-list) |
 | [1035-uncrossed-lines](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1035-uncrossed-lines/) | Medium |
@@ -1135,6 +1136,7 @@ Happy Coding! 🚀
 | [0733-flood-fill](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0733-flood-fill/) | Easy |
 | [0766-toeplitz-matrix](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0766-toeplitz-matrix) |
 | [0931-minimum-falling-path-sum](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0931-minimum-falling-path-sum/) | Medium |
+| [0994-rotting-oranges](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0994-rotting-oranges/) | Medium |
 | [1463-cherry-pickup-ii](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1463-cherry-pickup-ii/) | Hard |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2679-sum-in-a-matrix](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/2679-sum-in-a-matrix/) | Medium |
@@ -1445,6 +1447,7 @@ Happy Coding! 🚀
 | [0662-maximum-width-of-binary-tree](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0733-flood-fill/) | Easy |
 | [0965-univalued-binary-tree](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0965-univalued-binary-tree) |
+| [0994-rotting-oranges](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0994-rotting-oranges/) | Medium |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1302-deepest-leaves-sum/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
