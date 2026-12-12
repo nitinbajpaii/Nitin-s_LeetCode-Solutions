@@ -552,6 +552,7 @@ Happy Coding! 🚀
 | [2367-number-of-arithmetic-triplets](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2396-strictly-palindromic-number](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/2396-strictly-palindromic-number) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/2486-append-characters-to-string-to-make-subsequence/) | Medium |
 | [2540-minimum-common-value](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/2540-minimum-common-value) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
@@ -776,6 +777,7 @@ Happy Coding! 🚀
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [2390-removing-stars-from-a-string](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2418-sort-the-people](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/2418-sort-the-people/) | Easy |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/2486-append-characters-to-string-to-make-subsequence/) | Medium |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2785-sort-vowels-in-a-string](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/2785-sort-vowels-in-a-string/) | Medium |
 | [2942-find-words-containing-character](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/2942-find-words-containing-character) |
@@ -1057,6 +1059,7 @@ Happy Coding! 🚀
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/2486-append-characters-to-string-to-make-subsequence/) | Medium |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/4000-largest-integer-with-given-digit-sum/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
