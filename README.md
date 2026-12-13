@@ -248,6 +248,7 @@ Happy Coding! 🚀
 | [3663-find-the-least-frequent-digit](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/3663-find-the-least-frequent-digit) |
 | [3678-smallest-absent-positive-greater-than-average](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/3678-smallest-absent-positive-greater-than-average) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
+| [3689-maximum-total-subarray-value-i](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3689-maximum-total-subarray-value-i/) | Medium |
 | [3701-compute-alternating-sum](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
@@ -1062,6 +1063,7 @@ Happy Coding! 🚀
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/2486-append-characters-to-string-to-make-subsequence/) | Medium |
+| [3689-maximum-total-subarray-value-i](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3689-maximum-total-subarray-value-i/) | Medium |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/4000-largest-integer-with-given-digit-sum/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
