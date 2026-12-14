@@ -253,6 +253,7 @@ Happy Coding! 🚀
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3731-find-missing-elements/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
@@ -872,6 +873,7 @@ Happy Coding! 🚀
 | [3011-find-if-array-can-be-sorted](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/3011-find-if-array-can-be-sorted) |
 | [3024-type-of-triangle](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/3024-type-of-triangle) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3731-find-missing-elements/) | Easy |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
 ## Stack
@@ -1070,6 +1072,7 @@ Happy Coding! 🚀
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/2486-append-characters-to-string-to-make-subsequence/) | Medium |
 | [3689-maximum-total-subarray-value-i](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3689-maximum-total-subarray-value-i/) | Medium |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/4000-largest-integer-with-given-digit-sum/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
