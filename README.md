@@ -1394,6 +1394,7 @@ Happy Coding! 🚀
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0958-check-completeness-of-a-binary-tree](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0958-check-completeness-of-a-binary-tree/) | Medium |
 | [0965-univalued-binary-tree](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0965-univalued-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1302-deepest-leaves-sum/) | Medium |
@@ -1439,6 +1440,7 @@ Happy Coding! 🚀
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0958-check-completeness-of-a-binary-tree](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0958-check-completeness-of-a-binary-tree/) | Medium |
 | [0965-univalued-binary-tree](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0965-univalued-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1302-deepest-leaves-sum/) | Medium |
@@ -1470,6 +1472,7 @@ Happy Coding! 🚀
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0733-flood-fill/) | Easy |
+| [0958-check-completeness-of-a-binary-tree](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0958-check-completeness-of-a-binary-tree/) | Medium |
 | [0965-univalued-binary-tree](https://github.com/nitinbajpaii/Nitin---DSA-Solutions/tree/master/0965-univalued-binary-tree) |
 | [0994-rotting-oranges](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/0994-rotting-oranges/) | Medium |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/nitinbajpaii/Nitin-s_DSA-Solutions/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
