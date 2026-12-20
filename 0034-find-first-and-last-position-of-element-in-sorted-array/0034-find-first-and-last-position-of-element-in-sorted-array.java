@@ -1,20 +1,21 @@
 class Solution {
     public int[] searchRange(int[] nums, int target) {
-        int[] res = new int[2];
-        res[0]= binary_search(nums,target,true);
-        res[1]=binary_search(nums,target,false);
-        return res;
+        int[] arr = new int[2];
+        arr[0]= BS(nums,target,true);
+        arr[1]=BS(nums,target,false);
+        return arr;
     }
-    public int binary_search(int[] nums,int target,boolean flag){
+    public int BS(int[] nums,int target,boolean flag){
+        int n = nums.length;
         int start=0;
+        int end = n-1;
         int res=-1;
-        int end = nums.length-1;
         while(start<=end){
             int mid = start+(end-start)/2;
             if(nums[mid]==target){
                 res = mid;
                 if(flag){
-                    end=mid-1;
+                    end = mid -1 ;
                 }
                 else{
                     start=mid+1;
