@@ -21,6 +21,5 @@ class Solution {
                 matrix[row][c]=0;
             }
         }
-
     }
 }
